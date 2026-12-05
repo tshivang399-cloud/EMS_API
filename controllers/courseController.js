@@ -1,4 +1,4 @@
-const Course = require("../models/CourseModel");
+const Course = require("../models/courseModel");
 
 // Get All Courses
 const getCourses = async (req, res) => {
